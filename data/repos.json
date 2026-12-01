@@ -1,15 +1,15 @@
 [
  {
-  "name": "Petal.AI",
-  "code": "https://github.com/nitrimandylis/Petal.AI",
-  "homepage": null,
-  "what": "An AI Tutor developed in SwiftUI"
- },
- {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
   "what": "my site, as a man page. nicktrim.com"
+ },
+ {
+  "name": "Petal.AI",
+  "code": "https://github.com/nitrimandylis/Petal.AI",
+  "homepage": null,
+  "what": "An AI Tutor developed in SwiftUI"
  },
  {
   "name": "LLM-Mafia",
