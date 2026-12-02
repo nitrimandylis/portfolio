@@ -3,6 +3,14 @@
 Nick's personal site. Replaces breakOS (now night shift, os.nicktrim.com) as
 the link he hands people.
 
+## Status: finished (2026-12-02)
+
+The live man(1) site is the final design. The redesign that ran from
+October to December (ten mock rounds: polaroid, night, notebook, Excalifont,
+antialgorithm) is closed and none of it ships. From here on, only content
+updates: photos, cv ticks, the automatic work and films data.
+Everything below is history.
+
 ## Redesign (grilled 2026-10-12)
 
 The polaroid-table site (2026-10-09) was judged a costume: one motif on every
