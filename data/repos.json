@@ -1,5 +1,11 @@
 [
  {
+  "name": "scripts",
+  "code": "https://github.com/nitrimandylis/scripts",
+  "homepage": null,
+  "what": "Small local tools, one Python file each, run with uv"
+ },
+ {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
@@ -190,12 +196,6 @@
   "code": "https://github.com/nitrimandylis/kizuna",
   "homepage": "https://kizuna-initiative.vercel.app",
   "what": "The online platform hosting the Kizuna Initiative"
- },
- {
-  "name": "scripts",
-  "code": "https://github.com/nitrimandylis/scripts",
-  "homepage": null,
-  "what": "Small local tools, one Python file each, run with uv"
  },
  {
   "name": "brushwork",
