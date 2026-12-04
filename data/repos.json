@@ -1,15 +1,27 @@
 [
  {
-  "name": "scripts",
-  "code": "https://github.com/nitrimandylis/scripts",
+  "name": "leftonread",
+  "code": "https://github.com/nitrimandylis/leftonread",
   "homepage": null,
-  "what": "Small local tools, one Python file each, run with uv"
+  "what": "Turn your Instagram data export into a Wrapped for each chat and a ranked archive of the reels you traded. Runs locally."
+ },
+ {
+  "name": "bacpack",
+  "code": "https://github.com/nitrimandylis/bacpack",
+  "homepage": null,
+  "what": "ManageBac from the terminal: what's due, CAS experiences and reflections, and Learner Portfolio entries"
  },
  {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
   "what": "my site, as a man page. nicktrim.com"
+ },
+ {
+  "name": "scripts",
+  "code": "https://github.com/nitrimandylis/scripts",
+  "homepage": null,
+  "what": "Small local tools, one Python file each, run with uv"
  },
  {
   "name": "Petal.AI",
@@ -58,12 +70,6 @@
   "code": "https://github.com/nitrimandylis/lilt",
   "homepage": null,
   "what": "Word-by-word lyrics on the macOS lock screen. An open clone of Verci, rebuilt with Claude Code and REA"
- },
- {
-  "name": "bacpack",
-  "code": "https://github.com/nitrimandylis/bacpack",
-  "homepage": null,
-  "what": "ManageBac from the terminal: what's due, CAS experiences and reflections, and Learner Portfolio entries"
  },
  {
   "name": "lamp",
