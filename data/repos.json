@@ -1,11 +1,5 @@
 [
  {
-  "name": "leftonread",
-  "code": "https://github.com/nitrimandylis/leftonread",
-  "homepage": null,
-  "what": "Turn your Instagram data export into a Wrapped for each chat and a ranked archive of the reels you traded. Runs locally."
- },
- {
   "name": "bacpack",
   "code": "https://github.com/nitrimandylis/bacpack",
   "homepage": null,
@@ -16,6 +10,12 @@
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
   "what": "my site, as a man page. nicktrim.com"
+ },
+ {
+  "name": "leftonread",
+  "code": "https://github.com/nitrimandylis/leftonread",
+  "homepage": null,
+  "what": "Turn your Instagram data export into a Wrapped for each chat and a ranked archive of the reels you traded. Runs locally."
  },
  {
   "name": "scripts",
