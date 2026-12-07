@@ -1,15 +1,27 @@
 [
  {
-  "name": "LLM-Mafia",
-  "code": "https://github.com/nitrimandylis/LLM-Mafia",
-  "homepage": "https://mafia.nicktrim.com",
-  "what": "No humans, pure model-vs-model deception. A Mafia game where every seat is an LLM, replayed as a noir episode you can watch."
+  "name": "pit-wall",
+  "code": "https://github.com/nitrimandylis/pit-wall",
+  "homepage": null,
+  "what": "An F1 strategy game for the Miyoo Flip where you only see the timing screen"
+ },
+ {
+  "name": "flick",
+  "code": "https://github.com/nitrimandylis/flick",
+  "homepage": "https://couch.nicktrim.com",
+  "what": "Search a film or a show, pick a torrent, watch it now in a terminal UI. Or watch together, in sync, from two places."
  },
  {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
   "what": "my site, as a man page. nicktrim.com"
+ },
+ {
+  "name": "LLM-Mafia",
+  "code": "https://github.com/nitrimandylis/LLM-Mafia",
+  "homepage": "https://mafia.nicktrim.com",
+  "what": "No humans, pure model-vs-model deception. A Mafia game where every seat is an LLM, replayed as a noir episode you can watch."
  },
  {
   "name": "bacpack",
@@ -40,12 +52,6 @@
   "code": "https://github.com/nitrimandylis/swatchbook",
   "homepage": null,
   "what": "Six colour palettes for swatch, my macOS theming CLI. Wallpapers not included."
- },
- {
-  "name": "flick",
-  "code": "https://github.com/nitrimandylis/flick",
-  "homepage": "https://couch.nicktrim.com",
-  "what": "Search a film or a show, pick a torrent, watch it now in a terminal UI. Or watch together, in sync, from two places."
  },
  {
   "name": "sealfetch",
