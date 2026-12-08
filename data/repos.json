@@ -1,5 +1,17 @@
 [
  {
+  "name": "scripts",
+  "code": "https://github.com/nitrimandylis/scripts",
+  "homepage": null,
+  "what": "Small local tools, one Python file each, run with uv"
+ },
+ {
+  "name": "portfolio",
+  "code": "https://github.com/nitrimandylis/portfolio",
+  "homepage": "https://nicktrim.com",
+  "what": "my site, as a man page. nicktrim.com"
+ },
+ {
   "name": "pit-wall",
   "code": "https://github.com/nitrimandylis/pit-wall",
   "homepage": null,
@@ -10,12 +22,6 @@
   "code": "https://github.com/nitrimandylis/flick",
   "homepage": "https://couch.nicktrim.com",
   "what": "Search a film or a show, pick a torrent, watch it now in a terminal UI. Or watch together, in sync, from two places."
- },
- {
-  "name": "portfolio",
-  "code": "https://github.com/nitrimandylis/portfolio",
-  "homepage": "https://nicktrim.com",
-  "what": "my site, as a man page. nicktrim.com"
  },
  {
   "name": "LLM-Mafia",
@@ -34,12 +40,6 @@
   "code": "https://github.com/nitrimandylis/leftonread",
   "homepage": null,
   "what": "Turn your Instagram data export into a Wrapped for each chat and a ranked archive of the reels you traded. Runs locally."
- },
- {
-  "name": "scripts",
-  "code": "https://github.com/nitrimandylis/scripts",
-  "homepage": null,
-  "what": "Small local tools, one Python file each, run with uv"
  },
  {
   "name": "Petal.AI",
