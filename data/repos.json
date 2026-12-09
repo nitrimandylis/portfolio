@@ -1,15 +1,15 @@
 [
  {
-  "name": "scripts",
-  "code": "https://github.com/nitrimandylis/scripts",
-  "homepage": null,
-  "what": "Small local tools, one Python file each, run with uv"
- },
- {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
   "what": "my site, as a man page. nicktrim.com"
+ },
+ {
+  "name": "scripts",
+  "code": "https://github.com/nitrimandylis/scripts",
+  "homepage": null,
+  "what": "Small local tools, one Python file each, run with uv"
  },
  {
   "name": "pit-wall",
