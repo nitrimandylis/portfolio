@@ -1,5 +1,23 @@
 [
  {
+  "name": "survive",
+  "code": "https://github.com/nitrimandylis/survive",
+  "homepage": "https://survive.nicktrim.com",
+  "what": "A countdown PWA for the last stretch of the IB Diploma: school days left, in one big number"
+ },
+ {
+  "name": "lilt",
+  "code": "https://github.com/nitrimandylis/lilt",
+  "homepage": null,
+  "what": "Word-by-word lyrics on the macOS lock screen. An open clone of Verci, rebuilt with Claude Code and REA"
+ },
+ {
+  "name": "lamp",
+  "code": "https://github.com/nitrimandylis/lamp",
+  "homepage": null,
+  "what": "Terminal control for the Mi Bedside Lamp 2, entirely on your own network"
+ },
+ {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
@@ -70,18 +88,6 @@
   "code": "https://github.com/nitrimandylis/swatch",
   "homepage": null,
   "what": "A macOS desktop theming CLI that writes individual app configs from one palette"
- },
- {
-  "name": "lilt",
-  "code": "https://github.com/nitrimandylis/lilt",
-  "homepage": null,
-  "what": "Word-by-word lyrics on the macOS lock screen. An open clone of Verci, rebuilt with Claude Code and REA"
- },
- {
-  "name": "lamp",
-  "code": "https://github.com/nitrimandylis/lamp",
-  "homepage": null,
-  "what": "Terminal control for the Mi Bedside Lamp 2, entirely on your own network"
  },
  {
   "name": "moon-from-earth",
