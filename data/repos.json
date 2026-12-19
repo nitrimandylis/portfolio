@@ -1,5 +1,11 @@
 [
  {
+  "name": "aidetect",
+  "code": "https://github.com/nitrimandylis/aidetect",
+  "homepage": null,
+  "what": "Local, offline AI-writing detector — scores your own drafts paragraph-by-paragraph before a teacher runs Turnitin"
+ },
+ {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
@@ -142,12 +148,6 @@
   "code": "https://github.com/nitrimandylis/bootlog",
   "homepage": null,
   "what": "Prints today's git commits as a kernel boot log"
- },
- {
-  "name": "aidetect",
-  "code": "https://github.com/nitrimandylis/aidetect",
-  "homepage": null,
-  "what": "Local, offline AI-writing detector — scores your own drafts paragraph-by-paragraph before a teacher runs Turnitin"
  },
  {
   "name": "apex",
