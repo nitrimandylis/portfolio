@@ -2,6 +2,17 @@
  "source": "https://letterboxd.com/nick_trim8/rss/",
  "films": [
   {
+   "id": "letterboxd-watch-1639460379",
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "watched": "2026-12-19",
+   "rating": 3.0,
+   "rewatch": false,
+   "url": "https://letterboxd.com/nick_trim8/film/avengers-doomsday/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-600-0-900-crop.jpg?v=200498b411",
+   "review": ""
+  },
+  {
    "id": "letterboxd-watch-1623757843",
    "title": "Dune: Part Two",
    "year": 2024,
