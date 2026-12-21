@@ -1,5 +1,11 @@
 [
  {
+  "name": "postmortem",
+  "code": "https://github.com/nitrimandylis/postmortem",
+  "homepage": null,
+  "what": "A local chess game review: native Stockfish labels every move by chess.com's published rules"
+ },
+ {
   "name": "portfolio",
   "code": "https://github.com/nitrimandylis/portfolio",
   "homepage": "https://nicktrim.com",
