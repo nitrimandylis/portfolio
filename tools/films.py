@@ -39,7 +39,8 @@ def parse(xml_bytes):
 def merge(old, new):
     by_id = {f["id"]: f for f in old}
     by_id.update({f["id"]: f for f in new})   # a later edit to a review wins
-    return sorted(by_id.values(), key=lambda f: (f["watched"] or "", f["id"]), reverse=True)
+    dated = [f for f in by_id.values() if f["watched"]]   # reviews without a watch date are not diary entries
+    return sorted(dated, key=lambda f: (f["watched"], f["id"]), reverse=True)
 
 if __name__ == "__main__":
     old = json.loads(OUT.read_text())["films"] if OUT.exists() else []
