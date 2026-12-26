@@ -28,7 +28,6 @@ export const rest = [
   ['bootlog', 'https://github.com/nitrimandylis/bootlog', "today's commits as a kernel boot log"],
   ['loosethreads', 'https://loosethreads.nicktrim.com', 'anonymous gossip on a detective corkboard'],
   ['clawdarium', 'https://github.com/nitrimandylis/clawdarium', 'an aquarium of pixel crab animations'],
-  ['Starspace', 'https://starspace.nicktrim.com', 'three fields of computer science, explained for school'],
   ['night shift', 'https://os.nicktrim.com', 'the old site, disguised as an operating system'],
 ];
 // the right-hand cell: 'live' when the project has a site, 'code' when it has a repo
