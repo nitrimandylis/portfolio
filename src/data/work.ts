@@ -23,13 +23,11 @@ export const rest = [
   ['cine', 'https://github.com/nitrimandylis/cine', 'Athens cinema showtimes with verdicts attached'],
   ['dovetail', 'https://github.com/nitrimandylis/dovetail', 'finds, backs up and diffs Mac app configs'],
   ['shelf', 'https://github.com/nitrimandylis/shelf', 'every repo you have, GitHub and local, in one table'],
-  ['gridwatch', 'https://github.com/nitrimandylis/gridwatch', 'F1 standings and what it takes to clinch'],
   ['excali', 'https://github.com/nitrimandylis/excali', 'opens Excalidraw files from the terminal, autosaving'],
   ['lamp', 'https://github.com/nitrimandylis/lamp', 'a bedside lamp, controlled from the shell'],
   ['bootlog', 'https://github.com/nitrimandylis/bootlog', "today's commits as a kernel boot log"],
   ['loosethreads', 'https://loosethreads.nicktrim.com', 'anonymous gossip on a detective corkboard'],
   ['clawdarium', 'https://github.com/nitrimandylis/clawdarium', 'an aquarium of pixel crab animations'],
-  ['IB news site', 'https://news.nicktrim.com', 'a school newspaper with its own CMS'],
   ['Starspace', 'https://starspace.nicktrim.com', 'three fields of computer science, explained for school'],
   ['night shift', 'https://os.nicktrim.com', 'the old site, disguised as an operating system'],
 ];

@@ -42,12 +42,6 @@
   "what": "Terminal control for the Mi Bedside Lamp 2, entirely on your own network"
  },
  {
-  "name": "scripts",
-  "code": "https://github.com/nitrimandylis/scripts",
-  "homepage": null,
-  "what": "Small local tools, one Python file each, run with uv"
- },
- {
   "name": "pit-wall",
   "code": "https://github.com/nitrimandylis/pit-wall",
   "homepage": null,
@@ -76,18 +70,6 @@
   "code": "https://github.com/nitrimandylis/Petal.AI",
   "homepage": null,
   "what": "An AI Tutor developed in SwiftUI"
- },
- {
-  "name": "swatchbook",
-  "code": "https://github.com/nitrimandylis/swatchbook",
-  "homepage": null,
-  "what": "Six colour palettes for swatch, my macOS theming CLI. Wallpapers not included."
- },
- {
-  "name": "sealfetch",
-  "code": "https://github.com/nitrimandylis/sealfetch",
-  "homepage": null,
-  "what": "the seal: source of truth for Nick's mascot, its variants, and the wallpapers that report on their own working conditions"
  },
  {
   "name": "swatch",
@@ -126,30 +108,6 @@
   "what": "A personal CLI for finding, backing up, and safely editing macOS configs. Live files on one side, a local git repo on the other, nothing symlinked in between."
  },
  {
-  "name": "nous",
-  "code": "https://github.com/nitrimandylis/nous",
-  "homepage": null,
-  "what": "See any folder of linked markdown as a force graph, served on localhost"
- },
- {
-  "name": "shelf",
-  "code": "https://github.com/nitrimandylis/shelf",
-  "homepage": null,
-  "what": "Every repo you have, on GitHub and on this machine, in one table"
- },
- {
-  "name": "excali",
-  "code": "https://github.com/nitrimandylis/excali",
-  "homepage": null,
-  "what": "Open .excalidraw files from the terminal in the real Excalidraw, with autosave — one dependency-free Bun script"
- },
- {
-  "name": "bootlog",
-  "code": "https://github.com/nitrimandylis/bootlog",
-  "homepage": null,
-  "what": "Prints today's git commits as a kernel boot log"
- },
- {
   "name": "apex",
   "code": "https://github.com/nitrimandylis/apex",
   "homepage": "https://apex.nicktrim.com",
@@ -180,45 +138,21 @@
   "what": "One-page pitch sites, one folder each, served off GitHub Pages"
  },
  {
-  "name": "kizuna",
-  "code": "https://github.com/nitrimandylis/kizuna",
-  "homepage": "https://kizuna-initiative.vercel.app",
-  "what": "The online platform hosting the Kizuna Initiative"
- },
- {
-  "name": "brushwork",
-  "code": "https://github.com/nitrimandylis/brushwork",
-  "homepage": null,
-  "what": "Turns a photograph into a painting made of visible brush strokes"
- },
- {
   "name": "agent-wrapped",
   "code": "https://github.com/nitrimandylis/agent-wrapped",
   "homepage": null,
   "what": "Your Claude Code month in review, scored and rendered as a shareable card. Runs entirely on your machine."
  },
  {
-  "name": "jazz",
-  "code": "https://github.com/nitrimandylis/jazz",
-  "homepage": null,
-  "what": "A terminal focus-video player"
- },
- {
-  "name": "nocturne",
-  "code": "https://github.com/nitrimandylis/nocturne",
-  "homepage": null,
-  "what": "A terminal music visualizer shaped like an apartment building at night, tapping macOS system audio"
+  "name": "tokenpilot",
+  "code": "https://github.com/nitrimandylis/tokenpilot",
+  "homepage": "https://tokenpilot.nicktrim.com",
+  "what": "LLM cost analysis and optimization tool for Anthropic and OpenAI Admin APIs"
  },
  {
   "name": "nitrimandylis",
   "code": "https://github.com/nitrimandylis/nitrimandylis",
   "homepage": null,
   "what": "IBDP student · CS HL · building AI tools, web apps, and things that scale"
- },
- {
-  "name": "loosethreads",
-  "code": "https://github.com/nitrimandylis/loosethreads",
-  "homepage": "https://loosethreads.nicktrim.com",
-  "what": "Anonymous gossip on an infinite detective-board. Pin it, connect the dots, trust nobody."
  }
 ]
