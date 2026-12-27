@@ -2,6 +2,17 @@
  "source": "https://letterboxd.com/nick_trim8/rss/",
  "films": [
   {
+   "id": "letterboxd-review-1656409889",
+   "title": "The Holiday",
+   "year": 2006,
+   "watched": "2026-12-26",
+   "rating": 3.5,
+   "rewatch": false,
+   "url": "https://letterboxd.com/nick_trim8/film/the-holiday/",
+   "poster": "https://a.ltrbxd.com/resized/film-poster/5/0/9/5/3/50953-the-holiday-0-600-0-900-crop.jpg?v=6fb4cb65e6",
+   "review": "decent romcom, most of the fun came from laughing at it and not with it."
+  },
+  {
    "id": "letterboxd-review-1654669603",
    "title": "Eyes Wide Shut",
    "year": 1999,
