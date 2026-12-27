@@ -6,16 +6,16 @@
   "what": "my site, as a man page. nicktrim.com"
  },
  {
-  "name": "postmortem",
-  "code": "https://github.com/nitrimandylis/postmortem",
-  "homepage": null,
-  "what": "A local chess game review: native Stockfish labels every move by chess.com's published rules"
- },
- {
   "name": "LLM-Mafia",
   "code": "https://github.com/nitrimandylis/LLM-Mafia",
   "homepage": "https://mafia.nicktrim.com",
   "what": "No humans, pure model-vs-model deception. A Mafia game where every seat is an LLM, replayed as a noir episode you can watch."
+ },
+ {
+  "name": "postmortem",
+  "code": "https://github.com/nitrimandylis/postmortem",
+  "homepage": null,
+  "what": "A local chess game review: native Stockfish labels every move by chess.com's published rules"
  },
  {
   "name": "aidetect",
