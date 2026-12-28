@@ -1,17 +1,5 @@
 [
  {
-  "name": "portfolio",
-  "code": "https://github.com/nitrimandylis/portfolio",
-  "homepage": "https://nicktrim.com",
-  "what": "my site, as a man page. nicktrim.com"
- },
- {
-  "name": "LLM-Mafia",
-  "code": "https://github.com/nitrimandylis/LLM-Mafia",
-  "homepage": "https://mafia.nicktrim.com",
-  "what": "No humans, pure model-vs-model deception. A Mafia game where every seat is an LLM, replayed as a noir episode you can watch."
- },
- {
   "name": "postmortem",
   "code": "https://github.com/nitrimandylis/postmortem",
   "homepage": null,
@@ -22,6 +10,24 @@
   "code": "https://github.com/nitrimandylis/aidetect",
   "homepage": null,
   "what": "Local, offline AI-writing detector — scores your own drafts paragraph-by-paragraph before a teacher runs Turnitin"
+ },
+ {
+  "name": "agent-wrapped",
+  "code": "https://github.com/nitrimandylis/agent-wrapped",
+  "homepage": null,
+  "what": "Your Claude Code month in review, scored and rendered as a shareable card. Runs entirely on your machine."
+ },
+ {
+  "name": "portfolio",
+  "code": "https://github.com/nitrimandylis/portfolio",
+  "homepage": "https://nicktrim.com",
+  "what": "my site, as a man page. nicktrim.com"
+ },
+ {
+  "name": "LLM-Mafia",
+  "code": "https://github.com/nitrimandylis/LLM-Mafia",
+  "homepage": "https://mafia.nicktrim.com",
+  "what": "No humans, pure model-vs-model deception. A Mafia game where every seat is an LLM, replayed as a noir episode you can watch."
  },
  {
   "name": "survive",
@@ -136,12 +142,6 @@
   "code": "https://github.com/nitrimandylis/pitch",
   "homepage": "https://pitch.nicktrim.com",
   "what": "One-page pitch sites, one folder each, served off GitHub Pages"
- },
- {
-  "name": "agent-wrapped",
-  "code": "https://github.com/nitrimandylis/agent-wrapped",
-  "homepage": null,
-  "what": "Your Claude Code month in review, scored and rendered as a shareable card. Runs entirely on your machine."
  },
  {
   "name": "tokenpilot",
