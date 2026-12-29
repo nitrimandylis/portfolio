@@ -1,5 +1,17 @@
 [
  {
+  "name": "apex",
+  "code": "https://github.com/nitrimandylis/apex",
+  "homepage": "https://apex.nicktrim.com",
+  "what": "An F1 dashboard with real standings and replayable telemetry from Jolpica + OpenF1"
+ },
+ {
+  "name": "portfolio",
+  "code": "https://github.com/nitrimandylis/portfolio",
+  "homepage": "https://nicktrim.com",
+  "what": "my site, as a man page. nicktrim.com"
+ },
+ {
   "name": "postmortem",
   "code": "https://github.com/nitrimandylis/postmortem",
   "homepage": null,
@@ -16,12 +28,6 @@
   "code": "https://github.com/nitrimandylis/agent-wrapped",
   "homepage": null,
   "what": "Your Claude Code month in review, scored and rendered as a shareable card. Runs entirely on your machine."
- },
- {
-  "name": "portfolio",
-  "code": "https://github.com/nitrimandylis/portfolio",
-  "homepage": "https://nicktrim.com",
-  "what": "my site, as a man page. nicktrim.com"
  },
  {
   "name": "LLM-Mafia",
@@ -112,12 +118,6 @@
   "code": "https://github.com/nitrimandylis/dovetail",
   "homepage": null,
   "what": "A personal CLI for finding, backing up, and safely editing macOS configs. Live files on one side, a local git repo on the other, nothing symlinked in between."
- },
- {
-  "name": "apex",
-  "code": "https://github.com/nitrimandylis/apex",
-  "homepage": "https://apex.nicktrim.com",
-  "what": "An F1 dashboard with real standings and replayable telemetry from Jolpica + OpenF1"
  },
  {
   "name": "os",
